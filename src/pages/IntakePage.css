@@ -431,3 +431,14 @@ select.ip-input {
   .ip-review-row { flex-direction: column; gap: 2px; }
   .ip-review-row-r { text-align: left; }
 }
+
+/* ═══ 에러 메시지 ═══ */
+.ip-error {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 13px;
+  color: #dc2626;
+  margin-bottom: 8px;
+}
