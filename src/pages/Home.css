@@ -1,0 +1,415 @@
+/* ═══════════════════════════════════════
+   Home.css — 세무회계 민택스 메인 페이지
+   네이비/화이트 기반, 깔끔한 신뢰감 톤
+═══════════════════════════════════════ */
+
+/* ── 변수 ── */
+:root {
+  --mt-navy: #0f2744;
+  --mt-navy-l: #1e3a5f;
+  --mt-navy-d: #091a30;
+  --mt-accent: #2563eb;
+  --mt-text: #1e293b;
+  --mt-text-l: #64748b;
+  --mt-text-ll: #94a3b8;
+  --mt-border: #e2e8f0;
+  --mt-bg: #f8f9fb;
+  --mt-radius: 14px;
+  --mt-max: 1140px;
+}
+
+.mt-home {
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--mt-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══ HERO ═══ */
+.mt-hero {
+  position: relative;
+  background: linear-gradient(145deg, var(--mt-navy) 0%, var(--mt-navy-l) 100%);
+  color: #fff;
+  overflow: hidden;
+}
+.mt-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 75% 40%, rgba(37,99,235,.1) 0%, transparent 60%),
+    radial-gradient(ellipse at 20% 80%, rgba(184,134,11,.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+.mt-hero-inner {
+  max-width: var(--mt-max);
+  margin: 0 auto;
+  padding: 100px 32px 112px;
+  position: relative;
+  z-index: 2;
+}
+.mt-hero-badge {
+  display: inline-block;
+  padding: 6px 20px;
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,.6);
+  margin-bottom: 28px;
+  letter-spacing: 1.5px;
+}
+.mt-hero-title {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+  margin: 0 0 20px;
+}
+.mt-hero-desc {
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(255,255,255,.6);
+  font-weight: 300;
+  margin: 0 0 36px;
+}
+.mt-hero-ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ═══ BUTTONS ═══ */
+.mt-btn-primary {
+  padding: 14px 36px;
+  border: none;
+  border-radius: 10px;
+  background: var(--mt-accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.mt-btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37,99,235,.3);
+}
+.mt-btn-ghost {
+  padding: 14px 36px;
+  border: 1.5px solid rgba(255,255,255,.2);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.mt-btn-ghost:hover {
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.35);
+}
+.mt-btn-white {
+  padding: 14px 36px;
+  border: none;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--mt-navy);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.mt-btn-white:hover {
+  background: #f1f5f9;
+  transform: translateY(-2px);
+}
+.mt-btn-ghost-w {
+  padding: 14px 36px;
+  border: 1.5px solid rgba(255,255,255,.2);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: all .2s;
+}
+.mt-btn-ghost-w:hover {
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.35);
+}
+
+/* ═══ SECTION 공통 ═══ */
+.mt-section {
+  padding: 80px 0;
+  background: var(--mt-bg);
+}
+.mt-section.mt-white {
+  background: #fff;
+}
+.mt-inner {
+  max-width: var(--mt-max);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+.mt-sec-title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0 0 10px;
+  text-align: center;
+}
+.mt-sec-desc {
+  font-size: 15px;
+  color: var(--mt-text-l);
+  text-align: center;
+  margin: 0 0 48px;
+  line-height: 1.6;
+}
+
+/* ═══ SERVICE CARDS ═══ */
+.mt-svc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.mt-svc-card {
+  background: #fff;
+  border: 1.5px solid var(--mt-border);
+  border-radius: var(--mt-radius);
+  padding: 28px 24px;
+  cursor: pointer;
+  transition: all .25s;
+  position: relative;
+}
+.mt-svc-card:hover {
+  border-color: var(--mt-navy);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(15,39,68,.08);
+}
+.mt-svc-icon {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+.mt-svc-name {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mt-svc-desc {
+  font-size: 13px;
+  color: var(--mt-text-l);
+  line-height: 1.6;
+  padding-right: 20px;
+}
+.mt-svc-arrow {
+  position: absolute;
+  top: 24px;
+  right: 22px;
+  font-size: 18px;
+  color: var(--mt-text-ll);
+  transition: all .2s;
+}
+.mt-svc-card:hover .mt-svc-arrow {
+  color: var(--mt-navy);
+  transform: translateX(4px);
+}
+
+/* ═══ STEPS ═══ */
+.mt-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.mt-step {
+  text-align: center;
+  padding: 20px 8px;
+}
+.mt-step-num {
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--mt-navy);
+  opacity: 0.08;
+  margin-bottom: 2px;
+  letter-spacing: -1px;
+}
+.mt-step-icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.mt-step-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mt-step-desc {
+  font-size: 12px;
+  color: var(--mt-text-l);
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+/* ═══ STRENGTHS ═══ */
+.mt-str-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.mt-str-card {
+  background: #fff;
+  border: 1px solid var(--mt-border);
+  border-radius: var(--mt-radius);
+  padding: 32px 22px;
+  text-align: center;
+  transition: all .2s;
+}
+.mt-str-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,.05);
+}
+.mt-str-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+.mt-str-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.mt-str-desc {
+  font-size: 13px;
+  color: var(--mt-text-l);
+  line-height: 1.7;
+}
+
+/* ═══ FEE ═══ */
+.mt-fee-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.mt-fee-card {
+  background: var(--mt-bg);
+  border: 1px solid var(--mt-border);
+  border-radius: var(--mt-radius);
+  padding: 24px 28px;
+}
+.mt-fee-label {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--mt-navy);
+}
+.mt-fee-label.sep {
+  color: var(--mt-text-ll);
+}
+.mt-fee-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.mt-fee-list li {
+  font-size: 14px;
+  color: var(--mt-text);
+  line-height: 1.5;
+  padding-left: 16px;
+  position: relative;
+}
+.mt-fee-list li::before {
+  content: "·";
+  position: absolute;
+  left: 0;
+  font-weight: 900;
+  color: var(--mt-accent);
+}
+.mt-fee-note {
+  font-size: 13px;
+  color: var(--mt-text-l);
+  text-align: center;
+  margin: 8px 0 0;
+}
+
+/* ═══ CTA ═══ */
+.mt-cta {
+  background: var(--mt-navy);
+  color: #fff;
+  padding: 72px 0;
+  text-align: center;
+}
+.mt-cta-inner {
+  max-width: var(--mt-max);
+  margin: 0 auto;
+  padding: 0 32px;
+}
+.mt-cta-title {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 0 0 14px;
+}
+.mt-cta-desc {
+  font-size: 15px;
+  color: rgba(255,255,255,.6);
+  line-height: 1.8;
+  margin: 0 0 32px;
+}
+.mt-cta-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 1024px) {
+  .mt-str-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .mt-svc-grid { grid-template-columns: repeat(2, 1fr); }
+  .mt-steps { grid-template-columns: repeat(3, 1fr); }
+  .mt-hero-title { font-size: 38px; }
+}
+
+@media (max-width: 640px) {
+  .mt-hero-inner { padding: 64px 20px 76px; }
+  .mt-hero-title { font-size: 30px; }
+  .mt-hero-desc { font-size: 15px; }
+  .mt-hero-badge { font-size: 11px; padding: 5px 14px; letter-spacing: 0.5px; }
+
+  .mt-section { padding: 52px 0; }
+  .mt-inner { padding: 0 18px; }
+  .mt-sec-title { font-size: 22px; }
+  .mt-sec-desc { font-size: 14px; margin-bottom: 32px; }
+
+  .mt-svc-grid { grid-template-columns: 1fr; }
+  .mt-svc-card { padding: 22px 20px; }
+
+  .mt-steps { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  .mt-step { padding: 16px 6px; }
+
+  .mt-str-grid { grid-template-columns: 1fr; }
+  .mt-str-card { padding: 24px 20px; text-align: left; display: flex; gap: 16px; align-items: flex-start; }
+  .mt-str-icon { margin-bottom: 0; font-size: 28px; flex-shrink: 0; }
+
+  .mt-fee-grid { grid-template-columns: 1fr; }
+
+  .mt-cta { padding: 52px 0; }
+  .mt-cta-title { font-size: 24px; }
+  .mt-cta-inner { padding: 0 20px; }
+  .mt-cta-btns { flex-direction: column; align-items: center; }
+
+  .mt-btn-primary,
+  .mt-btn-ghost,
+  .mt-btn-white,
+  .mt-btn-ghost-w { width: 100%; text-align: center; justify-content: center; }
+}

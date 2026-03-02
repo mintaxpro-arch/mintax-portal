@@ -1,0 +1,386 @@
+/* ═══════════════════════════════════════
+   RequestPage.css — 고객 자료 업로드 페이지
+═══════════════════════════════════════ */
+
+.rp-page {
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 16px 60px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══ 유효하지 않은 링크 ═══ */
+.rp-empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+.rp-empty-icon { font-size: 48px; margin-bottom: 16px; }
+.rp-empty-title { font-size: 22px; font-weight: 700; margin: 0 0 10px; }
+.rp-empty-desc { font-size: 14px; color: #64748b; line-height: 1.7; margin: 0; }
+
+/* ═══ 케이스 헤더 ═══ */
+.rp-header {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+.rp-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+.rp-header-cat {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+.rp-header-name {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+.rp-header-badge {
+  padding: 5px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* 메타 */
+.rp-header-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+.rp-dday {
+  padding: 2px 10px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 700;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.rp-dday.urgent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* 진행률 */
+.rp-progress-section {
+  background: #f8f9fb;
+  border-radius: 12px;
+  padding: 16px;
+}
+.rp-progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.rp-progress-pct {
+  color: #2563eb;
+  font-weight: 800;
+}
+.rp-progress-bar {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 100px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.rp-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  border-radius: 100px;
+  transition: width .4s ease;
+}
+.rp-progress-detail {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* ═══ 탭 ═══ */
+.rp-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.rp-tab {
+  padding: 10px 16px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.rp-tab:hover {
+  border-color: #0f2744;
+  color: #0f2744;
+}
+.rp-tab.on {
+  border-color: #0f2744;
+  background: #0f2744;
+  color: #fff;
+}
+
+/* ═══ 콘텐츠 ═══ */
+.rp-content {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+/* ═══ 체크리스트 ═══ */
+.rp-cl-group {
+  margin-bottom: 24px;
+}
+.rp-cl-group:last-child {
+  margin-bottom: 0;
+}
+.rp-cl-group-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f2744;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #0f2744;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.rp-cl-group-title.opt {
+  color: #64748b;
+  border-bottom-color: #e2e8f0;
+}
+.rp-cl-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+/* 아이템 */
+.rp-cl-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.rp-cl-item:last-child {
+  border-bottom: none;
+}
+.rp-cl-item.done {
+  opacity: .7;
+}
+.rp-cl-check {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.rp-cl-info {
+  flex: 1;
+  min-width: 0;
+}
+.rp-cl-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.rp-cl-req {
+  font-size: 10px;
+  font-weight: 700;
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+.rp-cl-desc {
+  font-size: 12px;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+.rp-cl-file {
+  font-size: 12px;
+  color: #2563eb;
+  margin-top: 4px;
+}
+
+/* 업로드 버튼 */
+.rp-cl-action {
+  flex-shrink: 0;
+}
+.rp-cl-upload-btn {
+  padding: 7px 16px;
+  border: 1.5px solid #2563eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.rp-cl-upload-btn:hover {
+  background: #2563eb;
+  color: #fff;
+}
+.rp-cl-reupload {
+  padding: 7px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8f9fb;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.rp-cl-reupload:hover {
+  border-color: #94a3b8;
+  color: #1e293b;
+}
+
+/* ═══ 플레이스홀더 ═══ */
+.rp-placeholder {
+  text-align: center;
+  padding: 48px 20px;
+}
+.rp-placeholder-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+.rp-placeholder-text {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+.rp-placeholder-sub {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+/* ═══ 메시지 ═══ */
+.rp-messages {
+  display: flex;
+  flex-direction: column;
+  min-height: 300px;
+}
+.rp-msg-list {
+  flex: 1;
+}
+.rp-msg-input {
+  display: flex;
+  gap: 8px;
+  padding-top: 16px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 16px;
+}
+.rp-msg-field {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: all .2s;
+}
+.rp-msg-field:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,.08);
+}
+.rp-msg-send {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0f2744;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.rp-msg-send:hover:not(:disabled) {
+  background: #1e3a5f;
+}
+.rp-msg-send:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+/* ═══ 하단 안내 ═══ */
+.rp-footer-info {
+  margin-top: 8px;
+}
+.rp-send-info {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px 24px;
+}
+.rp-send-info b {
+  font-size: 14px;
+  display: block;
+  margin-bottom: 10px;
+}
+.rp-send-info ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.8;
+}
+.rp-privacy {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 12px 0 0;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 640px) {
+  .rp-page { padding: 16px 12px 48px; }
+  .rp-header { padding: 18px 16px; }
+  .rp-header-name { font-size: 18px; }
+  .rp-header-meta { font-size: 12px; gap: 10px; }
+
+  .rp-tabs { gap: 4px; }
+  .rp-tab { padding: 8px 12px; font-size: 12px; }
+
+  .rp-content { padding: 16px 14px; }
+  .rp-cl-item { flex-wrap: wrap; }
+  .rp-cl-action { margin-left: 30px; margin-top: 8px; }
+
+  .rp-send-info { padding: 16px 18px; }
+}

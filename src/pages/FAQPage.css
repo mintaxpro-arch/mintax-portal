@@ -1,0 +1,189 @@
+/* ═══════════════════════════════════════
+   FAQPage.css — 자주 묻는 질문 페이지
+═══════════════════════════════════════ */
+
+.fq-page {
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══ 페이지 헤더 ═══ */
+.fq-hero {
+  background: linear-gradient(145deg, #0f2744 0%, #1e3a5f 100%);
+  color: #fff;
+  padding: 64px 32px 48px;
+  text-align: center;
+}
+.fq-hero-title {
+  font-size: 34px;
+  font-weight: 800;
+  margin: 0 0 10px;
+  letter-spacing: -0.5px;
+}
+.fq-hero-desc {
+  font-size: 15px;
+  color: rgba(255,255,255,.6);
+  margin: 0;
+}
+
+/* ═══ 섹션 ═══ */
+.fq-section {
+  padding: 40px 0 80px;
+  background: #f8f9fb;
+}
+.fq-inner {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ═══ 탭 ═══ */
+.fq-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+.fq-tab {
+  padding: 9px 16px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 100px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all .2s;
+  color: #64748b;
+}
+.fq-tab:hover {
+  border-color: #0f2744;
+  color: #0f2744;
+}
+.fq-tab.on {
+  background: #0f2744;
+  border-color: #0f2744;
+  color: #fff;
+}
+
+/* ═══ FAQ 리스트 ═══ */
+.fq-list {
+  animation: fqFade .3s ease both;
+  margin-bottom: 36px;
+}
+@keyframes fqFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+.fq-list-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #0f2744;
+}
+.fq-list-icon {
+  font-size: 20px;
+}
+.fq-list-title {
+  font-size: 16px;
+  font-weight: 700;
+  flex: 1;
+}
+.fq-list-count {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+/* ═══ FAQ 아이템 ═══ */
+.fq-item {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all .2s;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.fq-item:hover {
+  border-color: #0f2744;
+}
+.fq-item.open {
+  border-color: #0f2744;
+  box-shadow: 0 2px 12px rgba(15,39,68,.06);
+}
+.fq-q {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 12px;
+}
+.fq-toggle {
+  font-size: 18px;
+  color: #94a3b8;
+  font-weight: 300;
+  width: 24px;
+  text-align: center;
+  flex-shrink: 0;
+}
+.fq-a {
+  padding: 0 20px 16px;
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.75;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 14px;
+  margin: 0 10px;
+}
+
+/* ═══ CTA ═══ */
+.fq-cta {
+  text-align: center;
+}
+.fq-cta-text {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 14px;
+}
+.fq-cta-btn {
+  padding: 14px 36px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .2s;
+}
+.fq-cta-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(37,99,235,.25);
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 640px) {
+  .fq-hero { padding: 48px 20px 36px; }
+  .fq-hero-title { font-size: 26px; }
+
+  .fq-section { padding: 28px 0 60px; }
+  .fq-inner { padding: 0 16px; }
+
+  .fq-tabs { gap: 6px; }
+  .fq-tab { padding: 7px 12px; font-size: 12px; }
+
+  .fq-q { font-size: 13px; padding: 14px 16px; }
+  .fq-a { font-size: 13px; }
+}
